@@ -1,0 +1,24 @@
+{
+  "approval_sha256": "3bc7bd1560908a2592314c472a40b11b3be8eea3a9437b7e591a095282f25e23",
+  "bundle_sha256": "021cd1b101ad0dc1a8c3f7471a5ba527aaf38ff3f76fe41e1147596aa81d9a5e",
+  "changed_paths": [
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md"
+  ],
+  "expanded_bundle_sha256": "021cd1b101ad0dc1a8c3f7471a5ba527aaf38ff3f76fe41e1147596aa81d9a5e",
+  "hashes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "ff217712f042abaef55477ae2124375fe562090d25725a23b700aff03abff403",
+    "wiki/hot.md": "db29c30cc7f918a9e60440e7f78ab41336bee3be058f2ba24eaab70fa4240b2a",
+    "wiki/index.md": "5d3e8fdf5b492ed15865a68edbc1eb3f3391c54177aa5baa20d933452c074232"
+  },
+  "modes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511
+  },
+  "operation_id": "promocode-card-review-11028176",
+  "operation_type": "markdown",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

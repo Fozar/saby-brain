@@ -346,6 +346,132 @@
           "relation": "supports"
         }
       ]
+    },
+    "clm-promocode-doc-review-20261113-objects": {
+      "text": "Алябушев предложил начать с определения промокода как сочетания кода и акции, затем объяснить тип, экземпляр и эмиссию.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+        "anchor": "Базовые объекты"
+      },
+      "reviewed_at": "2026-11-23",
+      "notes": "12:51–12:55 по расшифровке. Замечание ревью, не подтверждение реализации или согласования.",
+      "evidence": [
+        {
+          "source_id": "src-5b095055481921d00330",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-promocode-doc-review-20261113-storage": {
+      "text": "На ревью предложено развести хранение объектов и их свойств, сохранить связь с акцией и отдельно описать условие выдачи промокода.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+        "anchor": "Модель данных"
+      },
+      "reviewed_at": "2026-11-23",
+      "notes": "12:56–13:04 по расшифровке. Замечание ревью, не подтверждение реализации или согласования.",
+      "evidence": [
+        {
+          "source_id": "src-5b095055481921d00330",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-promocode-doc-review-20261113-scope": {
+      "text": "Алябушев отнёс получение выгоды в продаже к документации применения лояльности, а выдачу промокода за покупку оставил в документации промокодов.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+        "anchor": "Границы раздела"
+      },
+      "reviewed_at": "2026-11-23",
+      "notes": "13:04–13:06 по расшифровке. Замечание ревью, не подтверждение реализации или согласования.",
+      "evidence": [
+        {
+          "source_id": "src-5b095055481921d00330",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-promo-review-20261113-scope": {
+      "text": "На ревью 13.11.2026 Алябушев отнёс получение выгоды в продаже к документации применения лояльности, а выдачу промокода за покупку — к рассматриваемому разделу.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-23",
+      "notes": "Утверждение о границе обсуждаемого документа, не об устройстве всей системы.",
+      "evidence": [
+        {
+          "source_id": "src-e4183787d083c3575c8b",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-licensing-call-12-plan": {
+      "text": "На звонке договорились не сдавать пункты №07282646 и №07282658 по прежнему решению и вернуться к сдаче с переносом после нового техрешения и оценок.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-30",
+      "notes": "12:06–13:38. Факт договорённости, не подтверждение изменения статусов или сроков в СБИС.",
+      "evidence": [
+        {
+          "source_id": "src-61e0f36f2a0c5163c270",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-licensing-call-12-client-window": {
+      "text": "Для окна клиента в Рознице предложили отдельный метод с признаками отсутствия лицензии, чтобы предупреждение не зависело от наличия данных карты или бонусов.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-30",
+      "notes": "00:37–02:52. Контракт метода и интеграция с интерфейсом не согласованы.",
+      "evidence": [
+        {
+          "source_id": "src-61e0f36f2a0c5163c270",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-licensing-call-12-estimate": {
+      "text": "Грубая оценка «в пределах дня» на звонке относится к отдельному методу, а не ко всей доработке.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-11-30",
+      "notes": "08:36–09:18. Это запись оценки участника, не подтверждение трудозатрат.",
+      "evidence": [
+        {
+          "source_id": "src-61e0f36f2a0c5163c270",
+          "relation": "supports"
+        }
+      ]
     }
   },
   "generated_at": "2026-11-09T09:00:00Z"

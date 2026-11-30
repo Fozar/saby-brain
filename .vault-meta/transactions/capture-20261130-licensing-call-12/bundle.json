@@ -1,0 +1,18 @@
+{
+  "address_requests": [],
+  "expected_hashes": {
+    ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt": null
+  },
+  "operation_id": "capture-20261130-licensing-call-12",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction.v1",
+  "source_manifest_updates": {},
+  "writes": [
+    {
+      "content_file": "/mnt/c/Users/aa.timoshenko/PycharmProjects/claude-obsidian/inbox/Новая запись 12_transcript.txt",
+      "mode": "create",
+      "path": ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt",
+      "sha256": "da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a"
+    }
+  ]
+}

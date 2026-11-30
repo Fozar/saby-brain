@@ -1,0 +1,27 @@
+{
+  "approval_sha256": "1b83cd6c2d5b6d499de8ac7418ea20f186d50e9b7eb2412ae589f1419fc61fa3",
+  "bundle_sha256": "eee1f9c65d7de728ed073c0e7ced4c6e738f30cf8b9d6157c8e626d60e77cda3",
+  "changed_paths": [
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "expanded_bundle_sha256": "eee1f9c65d7de728ed073c0e7ced4c6e738f30cf8b9d6157c8e626d60e77cda3",
+  "hashes": {
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md": "adaafab13a0b702a9b23c90719942a8affbafe18898ff3cf6762cb4900c4ce13",
+    "wiki/hot.md": "445f53d1a114de0d292aec52208ba1ace128c7ffd90da8fda16913417007af05",
+    "wiki/index.md": "e096686de133bf79dcc4a69e01c94739d191bb4d7d4a42392be48aedc6bd002e",
+    "wiki/log.md": "c51ced4e3f483556f2206beddbfc5d5dabad04a4e40fceed9f07048155c7ab33"
+  },
+  "modes": {
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511
+  },
+  "operation_id": "task-07282646-oracle",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

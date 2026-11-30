@@ -1,0 +1,95 @@
+{
+  "applied": [
+    ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    "wiki/log.md",
+    "wiki/hot.md",
+    ".raw/.manifest.json"
+  ],
+  "approval_sha256": "8c7c47baee725ee63aa49a2b953a94b9d3c6a7d7ff3f0ccd1801c64c7872f0be",
+  "completed_epoch": 1795428334.3645313,
+  "created_epoch": 1795428333.957723,
+  "expanded_bundle_sha256": "ea973dd89d4fd42c357c5ad374dac152b63e26a99ccb3b2615dd75bced5fa719",
+  "input_bundle_sha256": "7b00e3af6af29ad383c8f46c09121226940b1e7cbb48aab6036fad84a766230c",
+  "operation_id": "ingest-20261123-sbis-dialog-01a1d450-supplied",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "0025183a7d9835cdbc36d2e0cb30c47dab626ec390854a23c5c4d2b90f13736f",
+      "original_mode": 384,
+      "original_sha256": "d6ce766edf53569e1cf3c48eca758f5220324234edeb1d813a013cf6dfc814d1",
+      "path": "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "e713f9d689f36f11c40d90b4dbecbb89973a1c080896959120b8f4b91303c9e4",
+      "original_mode": 384,
+      "original_sha256": "3c0e5620f86216be202eed3cda46c171f40ac07ea178229bd04c26ff85f00520",
+      "path": "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "2c8f15a1fd15beb56a8cf6802b1c71cfe56d1250771447c80bffa4b8590a5c71",
+      "original_mode": 384,
+      "original_sha256": "2b6711d10e190ba084ff935a03e7f65405d61a1238a9f24e12f45e2a0a6d368b",
+      "path": "wiki/meta/ledgers/source-ledger.json"
+    },
+    {
+      "backup": "0004.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "40356059aece09977cc7ff681fe687dcc582a78e366ac7389fdbaa97545547c4",
+      "original_mode": 384,
+      "original_sha256": "9adbc31c67cfd50f9abd4d96762b38ebf681383ea100bab788688a44a96c1e07",
+      "path": "wiki/meta/ledgers/claim-ledger.json"
+    },
+    {
+      "backup": "0005.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "afd8de7e470138e2bb597fa0faa36201ccf31c73f698a9df97a6d40bbc3b17fd",
+      "original_mode": 511,
+      "original_sha256": "86fad76eca1f661341b8d9591698e793c33d6113374b59c737e8cc0511109506",
+      "path": "wiki/log.md"
+    },
+    {
+      "backup": "0006.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "825fd7e53026e01b4924d5bb651a8a70fc434e8279d7692de828b7959245b5da",
+      "original_mode": 511,
+      "original_sha256": "e5ce4ff80d93cb01b834205db80137ab04d587145b633b3f1ef68e3c5869049a",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0007.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "896a099f09be97331c145c3fe715bd8a5f933c668ce27122b545827a20b22ec6",
+      "original_mode": 511,
+      "original_sha256": "03ca9c9e17fb7bc33875736b48580a78fdb20c0605a9684b793481aff748b437",
+      "path": ".raw/.manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "applied": [
+    "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "approval_sha256": "42e7402a071bde596882c0ee73c3ea5f08c08540545c0e41d5e16fdc5cb4bce7",
+  "completed_epoch": 1795518166.2676973,
+  "created_epoch": 1795518166.05578,
+  "expanded_bundle_sha256": "6df979a0df5ba05c3d3b5797136a2a8aaad11a1014541d574bd8185412897afc",
+  "input_bundle_sha256": "6df979a0df5ba05c3d3b5797136a2a8aaad11a1014541d574bd8185412897afc",
+  "operation_id": "save-11247950-verified",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "9e7e3f982ee8a8864586a25e979cf4eb0c34f2cdfb080606a900dc4afabe2e73",
+      "original_mode": 384,
+      "original_sha256": "2027d2271da864b2453c803b8a731a8a73a6400cacb69f957dcb5f203d7cb3d9",
+      "path": "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "a706efcc7b131aff023dd016926a5aa4b9b8923b9d92b551b25eeb7f25205756",
+      "original_mode": 511,
+      "original_sha256": "3785f93153a0acc9040acc863cf6b0c17d13de86b8e8736c0e284e0208972383",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "01394b70942613d096209b233f6315092fa9e7e076aa3d530d4f8dffbcaaac48",
+      "original_mode": 511,
+      "original_sha256": "9cb0d70b7d0d93331edd83583d76faf3fa44ca875e0032f071f7d0c30dc10022",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "0d70e41498960c60821a77854964acf4a887b2b6bbcb9adf4f318783683cca91",
+      "original_mode": 511,
+      "original_sha256": "b274a869e617a5399ceb0b2d8b4466075f8b3bb061e5b17f49e340ddb9242009",
+      "path": "wiki/log.md"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "applied": [
+    ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    ".vault-meta/address-counter.txt",
+    ".raw/.manifest.json"
+  ],
+  "approval_sha256": "5c91887c85a509895099e4c66370e77864934ffdee495d9b1778fcdfecb8bb83",
+  "completed_epoch": 1795428024.6142004,
+  "created_epoch": 1795428024.118861,
+  "expanded_bundle_sha256": "2dddc02d2a04054930e5908096c4cdab5afa1c187e1a4ad4f0ca56478c1f5b00",
+  "input_bundle_sha256": "736a92b10d6ced00a2068ab92b18073f408f6296cd27abb11373c601294de8e3",
+  "operation_id": "ingest-20261129-sbis-promocode-doc-review",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "d6ce766edf53569e1cf3c48eca758f5220324234edeb1d813a013cf6dfc814d1",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "9d0cd5c6dcc031c0da6cc733b83bb2082b17bfc41778758ed49064f25003daf6",
+      "original_mode": 384,
+      "original_sha256": "0a3de981eef54a62a7c8d622067b92ca90b762b82c81bfe302cc13d41b2ee4da",
+      "path": "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "a943fe17defcb59c41daf3fee3550c805b93a84a16467f0521bdd19f4d273212",
+      "original_mode": 511,
+      "original_sha256": "881d13f8b5d85b47d5a51eeedda70ed5049527d731c081611718e60cef0e43f1",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0004.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "0563b813a3368c07d274fc6283ca5b844525c07c3d2110e926cb9968a18d6ca8",
+      "original_mode": 511,
+      "original_sha256": "9e7c4c85a4b1197b9e80a25d67763d34d34035da15244d6a368e0aef49c7c143",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0005.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "86fad76eca1f661341b8d9591698e793c33d6113374b59c737e8cc0511109506",
+      "original_mode": 511,
+      "original_sha256": "1eb2a1d16951b3d05d4d35192ac902514cccf858d997034a9c0c6465bed4d0b5",
+      "path": "wiki/log.md"
+    },
+    {
+      "backup": "0006.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "2b6711d10e190ba084ff935a03e7f65405d61a1238a9f24e12f45e2a0a6d368b",
+      "original_mode": 384,
+      "original_sha256": "41902afba461ef9c690b1d022efd9df11b12cd19fe85d02b899d30ca5c3e7246",
+      "path": "wiki/meta/ledgers/source-ledger.json"
+    },
+    {
+      "backup": "0007.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "9adbc31c67cfd50f9abd4d96762b38ebf681383ea100bab788688a44a96c1e07",
+      "original_mode": 384,
+      "original_sha256": "2bad3b2f82ba260d82a0559c4cacc34b4ece1018264f11c29cfc9150ddc8c980",
+      "path": "wiki/meta/ledgers/claim-ledger.json"
+    },
+    {
+      "backup": "0008.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "b68cad9cd8e420a3e041a1b00ea41d0b5ae935301d48473a5636b9d1decebee8",
+      "original_mode": 511,
+      "original_sha256": "36103beaa76bddda3a1a03ffe13e29a1030635bc417d824bce35da4eda0550cb",
+      "path": ".vault-meta/address-counter.txt"
+    },
+    {
+      "backup": "0009.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "03ca9c9e17fb7bc33875736b48580a78fdb20c0605a9684b793481aff748b437",
+      "original_mode": 511,
+      "original_sha256": "637906929e1c7b316798ded39ebb1748dab991aa06da1847c3ec731d4d8f3714",
+      "path": ".raw/.manifest.json"
+    }
+  ]
+}

@@ -4,5 +4,6 @@
     "ITS-Dataview-Cards",
     "ITS-Image-Adjustments"
   ],
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }

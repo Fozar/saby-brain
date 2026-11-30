@@ -83,6 +83,66 @@
         "wiki/sources/zvonok-matyushev-timoshenko-license-dispatcher-2026-11-19.md",
         "wiki/concepts/Loyalty-External-License-Shift-Open-07282570.md"
       ]
+    },
+    "src-5b095055481921d00330": {
+      "title": "Ревью с Алябушевым: общие механизмы промокодов, 13.11.2026",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md"
+      },
+      "content_kind": "conversation",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": "70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa",
+      "ingested_at": "2026-11-23",
+      "retrieved_at": "2026-11-23",
+      "refresh_due": "2026-12-31",
+      "independence_key": "sbis-dialog-01a1d450-fa2a-7a31-aa84-c36801be2ac0",
+      "pages": [
+        "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+        "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+      ],
+      "notes": "https://dev.saby.ru/page/dialog/01a1d450-fa2a-7a31-aa84-c36801be2ac0 — полная текстовая выдача sbis_read_dialog, 100 сообщений; не аудиозапись."
+    },
+    "src-e4183787d083c3575c8b": {
+      "title": "Диалог Тимошенко — Алябушев, ревью документации промокодов, 13.11.2026 (выгрузка пользователя)",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md"
+      },
+      "content_kind": "conversation",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": "2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac",
+      "ingested_at": "2026-11-23",
+      "retrieved_at": "2026-11-23",
+      "refresh_due": "2027-11-23",
+      "independence_key": "sbis-dialog-01a1d450-fa2a-7a31-aa84-c36801be2ac0",
+      "pages": [
+        "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+        "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+      ],
+      "notes": "Переданная пользователем выгрузка: 108 сообщений; другая версия того же разговора, не независимое подтверждение."
+    },
+    "src-61e0f36f2a0c5163c270": {
+      "title": "Лицензии лояльности: пересмотр сценариев выбора клиента и регистрации Premium Bonus",
+      "origin": {
+        "kind": "file",
+        "locator": ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt"
+      },
+      "content_kind": "conversation",
+      "authority": "primary",
+      "review_status": "active",
+      "content_sha256": "da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a",
+      "ingested_at": "2026-11-30",
+      "retrieved_at": "2026-11-30",
+      "refresh_due": "2027-01-31",
+      "independence_key": "src-61e0f36f2a0c5163c270",
+      "pages": [
+        "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md",
+        "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md",
+        "wiki/concepts/Loyalty-External-License-PremiumBonus-Registration-07282658.md"
+      ]
     }
   },
   "generated_at": "2026-11-09T09:00:00Z"

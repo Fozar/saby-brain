@@ -1,0 +1,55 @@
+{
+  "applied": [
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "approval_sha256": "1b83cd6c2d5b6d499de8ac7418ea20f186d50e9b7eb2412ae589f1419fc61fa3",
+  "completed_epoch": 1795593594.915979,
+  "created_epoch": 1795593594.6713421,
+  "expanded_bundle_sha256": "eee1f9c65d7de728ed073c0e7ced4c6e738f30cf8b9d6157c8e626d60e77cda3",
+  "input_bundle_sha256": "eee1f9c65d7de728ed073c0e7ced4c6e738f30cf8b9d6157c8e626d60e77cda3",
+  "operation_id": "task-07282646-oracle",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "adaafab13a0b702a9b23c90719942a8affbafe18898ff3cf6762cb4900c4ce13",
+      "original_mode": 384,
+      "original_sha256": "410825d3f6465351b401a0ae60a2d427090bf0dbedb3fe88df594a640c8aa5a5",
+      "path": "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "e096686de133bf79dcc4a69e01c94739d191bb4d7d4a42392be48aedc6bd002e",
+      "original_mode": 511,
+      "original_sha256": "04b1ba689e030bfc611ec1b53cb6ffa3bbd52e2ecab5e57409da29e75ec55555",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "445f53d1a114de0d292aec52208ba1ace128c7ffd90da8fda16913417007af05",
+      "original_mode": 511,
+      "original_sha256": "e7289323b93ddf7573988d253de0b74dd20ca010350522c5c005b1cc22b1bb0d",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "c51ced4e3f483556f2206beddbfc5d5dabad04a4e40fceed9f07048155c7ab33",
+      "original_mode": 511,
+      "original_sha256": "24a85f7d490d4898b22563ef1b7a5e9a52da18b8a61c2af9dd105eccf7d80d98",
+      "path": "wiki/log.md"
+    }
+  ]
+}

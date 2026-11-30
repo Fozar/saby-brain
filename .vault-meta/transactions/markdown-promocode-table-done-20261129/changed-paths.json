@@ -1,0 +1,24 @@
+{
+  "approval_sha256": "a6bfccf739e083f0bae71e1a1c14d4f2e90d4226763d9723cc4deb79117da3c0",
+  "bundle_sha256": "f94e4a5b4b9c8c938eef4ed19ed9db69996ee7c1ad74afe4f5557bd77cc3ffe9",
+  "changed_paths": [
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md"
+  ],
+  "expanded_bundle_sha256": "f94e4a5b4b9c8c938eef4ed19ed9db69996ee7c1ad74afe4f5557bd77cc3ffe9",
+  "hashes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "777da5e9d5869475e379971e89b5fa6c36b06fd0c438e7e24e4794f679ba936a",
+    "wiki/hot.md": "94362d6a82238587fe5aa662bda6c2322f3eddb764d52d4c158a8a2e4d980cbb",
+    "wiki/index.md": "3cf02359f614c52753bc21820eb2c538a8a5e448319c4172ed8eae6290c1ec81"
+  },
+  "modes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511
+  },
+  "operation_id": "markdown-promocode-table-done-20261129",
+  "operation_type": "markdown",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

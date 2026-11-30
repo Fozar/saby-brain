@@ -1,0 +1,25 @@
+{
+  "applied": [
+    ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt"
+  ],
+  "approval_sha256": "695089a9718001549f3dc0e0bf2f6945269a3e02347aa7d075be30e2500f93dd",
+  "completed_epoch": 1796028568.3308427,
+  "created_epoch": 1796028568.2500393,
+  "expanded_bundle_sha256": "815e7c09cc468038c61ab490e283f0933a39d06bd9b910aa070ee25649ab568d",
+  "input_bundle_sha256": "815e7c09cc468038c61ab490e283f0933a39d06bd9b910aa070ee25649ab568d",
+  "operation_id": "capture-20261130-licensing-call-12",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt"
+    }
+  ]
+}

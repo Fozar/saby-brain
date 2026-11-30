@@ -1,0 +1,55 @@
+{
+  "applied": [
+    "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "approval_sha256": "29b851d4996bbd26216675b1a282a371a8eda50addd64b7da44a47c5b942e30b",
+  "completed_epoch": 1795516390.292511,
+  "created_epoch": 1795516390.0648305,
+  "expanded_bundle_sha256": "2bfebd8d406eed8c3a2ab65071fc22f2aa6b796f18296586da07bf0edee590fc",
+  "input_bundle_sha256": "2bfebd8d406eed8c3a2ab65071fc22f2aa6b796f18296586da07bf0edee590fc",
+  "operation_id": "save-20261124-referral-offers-11247950",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "749724fed207ee5005549541e982e1779caef23bbf57593ac1207da1bd5f9fde",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "e478bd54ddac8c1863af3bd092f5d6b1a0b81def6d965b4e8fb2812af8af581a",
+      "original_mode": 511,
+      "original_sha256": "2838719cbde448994f9e069824da7e73047d01f136d2cf14f6c11d9c5b306f59",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "1e1703e55f0c62beeeebe525c408124d61ad56024f2d07dc4a40f849c5bd5071",
+      "original_mode": 511,
+      "original_sha256": "54e887769280fc786463b919a21d033d4efca745b1a35924e50e399602220e5f",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "6902327e1e19302568116deacbbc93bc6272b5a6e6e71143ace9248a1c133b50",
+      "original_mode": 511,
+      "original_sha256": "b660b175df97bcec25ccf50eff9b4fc6701fc75922cab069f1d8393ed22e4f5b",
+      "path": "wiki/log.md"
+    }
+  ]
+}

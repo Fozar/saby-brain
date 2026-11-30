@@ -1,0 +1,45 @@
+{
+  "applied": [
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md"
+  ],
+  "approval_sha256": "cc53489ad6c6282e6dad1f1e3c62f8340c5814c6190971edb69920dc64a9d0b4",
+  "completed_epoch": 1795427538.2144465,
+  "created_epoch": 1795427538.0385518,
+  "expanded_bundle_sha256": "5c32c7a45b9681fee89d310e055b03159c6aad95bb217db6a4f9980e9b6335de",
+  "input_bundle_sha256": "5c32c7a45b9681fee89d310e055b03159c6aad95bb217db6a4f9980e9b6335de",
+  "operation_id": "markdown-promocode-doc-review-20261129",
+  "operation_type": "markdown",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "0a3de981eef54a62a7c8d622067b92ca90b762b82c81bfe302cc13d41b2ee4da",
+      "original_mode": 384,
+      "original_sha256": "6f24d650181075f630fc02640c8a1cbb2b1721f84b718b8998e7f2c5be457e6a",
+      "path": "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "881d13f8b5d85b47d5a51eeedda70ed5049527d731c081611718e60cef0e43f1",
+      "original_mode": 511,
+      "original_sha256": "2ef84b93ad48f8e9d2a4d912695303559ef64aa9178485e043241ac6fe807644",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "9e7c4c85a4b1197b9e80a25d67763d34d34035da15244d6a368e0aef49c7c143",
+      "original_mode": 511,
+      "original_sha256": "429dcfdd550276a86ef23ab82a9dd8752eeeff83215b528a3bebdc496791aa1b",
+      "path": "wiki/hot.md"
+    }
+  ]
+}

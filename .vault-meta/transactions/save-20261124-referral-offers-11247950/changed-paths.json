@@ -1,0 +1,27 @@
+{
+  "approval_sha256": "29b851d4996bbd26216675b1a282a371a8eda50addd64b7da44a47c5b942e30b",
+  "bundle_sha256": "2bfebd8d406eed8c3a2ab65071fc22f2aa6b796f18296586da07bf0edee590fc",
+  "changed_paths": [
+    "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "expanded_bundle_sha256": "2bfebd8d406eed8c3a2ab65071fc22f2aa6b796f18296586da07bf0edee590fc",
+  "hashes": {
+    "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md": "749724fed207ee5005549541e982e1779caef23bbf57593ac1207da1bd5f9fde",
+    "wiki/hot.md": "1e1703e55f0c62beeeebe525c408124d61ad56024f2d07dc4a40f849c5bd5071",
+    "wiki/index.md": "e478bd54ddac8c1863af3bd092f5d6b1a0b81def6d965b4e8fb2812af8af581a",
+    "wiki/log.md": "6902327e1e19302568116deacbbc93bc6272b5a6e6e71143ace9248a1c133b50"
+  },
+  "modes": {
+    "wiki/concepts/ReferralOffers-Tile-Reward-Month-11247950.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511
+  },
+  "operation_id": "save-20261124-referral-offers-11247950",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

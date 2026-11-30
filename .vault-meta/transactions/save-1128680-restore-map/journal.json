@@ -1,0 +1,55 @@
+{
+  "applied": [
+    "wiki/concepts/SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "approval_sha256": "a348b4cc217b54bc923d219d4a91e4185c2a602f7f67a182b1ad642622057f35",
+  "completed_epoch": 1795880235.2853923,
+  "created_epoch": 1795880235.0933359,
+  "expanded_bundle_sha256": "a3cc303e0800cf57b84683a39ba5c0b0137e95d337ebcd6c58cb14ccd3f60e3b",
+  "input_bundle_sha256": "a3cc303e0800cf57b84683a39ba5c0b0137e95d337ebcd6c58cb14ccd3f60e3b",
+  "operation_id": "save-1128680-restore-map",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 420,
+      "new_sha256": "be84770d71887b8ea804ab1866a6310353280b2598470001e780ef22d11c4447",
+      "original_mode": 420,
+      "original_sha256": "d18afdc6dc6c482e7a10b63787e1b9310b08748820d87533462369254df25d84",
+      "path": "wiki/concepts/SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "b5d4477ec9f2245e196d29ef06ac0a0a2deb8b2a26d4477930f745de2a7da428",
+      "original_mode": 511,
+      "original_sha256": "38b15b912ae6d9e947451695f055e29c6bfd0271a297acfc2166d5b7c79ed110",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "163481679679d437395f897a14489cc0c0eb21ef6e0a54b9eb85aaa80f135a0f",
+      "original_mode": 511,
+      "original_sha256": "71059bb3d7fd30512971c4e25308df401869d5a49aa899226cc88d9b206ce123",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "f7675dd9f89b96a1eb8ab2ca1f2368c45fe107bf6d2fc31df0de69521d04876c",
+      "original_mode": 511,
+      "original_sha256": "7f109b23fcd9e6636b82387faf1c86e49e6e5b5d0b80fa7dc71e8802fba120b4",
+      "path": "wiki/log.md"
+    }
+  ]
+}

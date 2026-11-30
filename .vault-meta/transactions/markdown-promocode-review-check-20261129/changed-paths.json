@@ -1,0 +1,24 @@
+{
+  "approval_sha256": "17b7fdf855d5b946794cd9ab49943523642e2c6e1c240e96139693a12e2b591f",
+  "bundle_sha256": "5c5e4d640f7bda22bcbc30eca79d5883015097e595f621bdf3aee8ed80691799",
+  "changed_paths": [
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md"
+  ],
+  "expanded_bundle_sha256": "5c5e4d640f7bda22bcbc30eca79d5883015097e595f621bdf3aee8ed80691799",
+  "hashes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "3c0e5620f86216be202eed3cda46c171f40ac07ea178229bd04c26ff85f00520",
+    "wiki/hot.md": "e5ce4ff80d93cb01b834205db80137ab04d587145b633b3f1ef68e3c5869049a",
+    "wiki/index.md": "1e52f92be5039f7ee3b6e1a973e34afa011fe4d4a5e7b6416daedc76ae5e0b59"
+  },
+  "modes": {
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511
+  },
+  "operation_id": "markdown-promocode-review-check-20261129",
+  "operation_type": "markdown",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

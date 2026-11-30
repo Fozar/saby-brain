@@ -1,0 +1,39 @@
+{
+  "approval_sha256": "8c7c47baee725ee63aa49a2b953a94b9d3c6a7d7ff3f0ccd1801c64c7872f0be",
+  "bundle_sha256": "7b00e3af6af29ad383c8f46c09121226940b1e7cbb48aab6036fad84a766230c",
+  "changed_paths": [
+    ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    "wiki/log.md",
+    "wiki/hot.md",
+    ".raw/.manifest.json"
+  ],
+  "expanded_bundle_sha256": "ea973dd89d4fd42c357c5ad374dac152b63e26a99ccb3b2615dd75bced5fa719",
+  "hashes": {
+    ".raw/.manifest.json": "896a099f09be97331c145c3fe715bd8a5f933c668ce27122b545827a20b22ec6",
+    ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md": "2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "e713f9d689f36f11c40d90b4dbecbb89973a1c080896959120b8f4b91303c9e4",
+    "wiki/hot.md": "825fd7e53026e01b4924d5bb651a8a70fc434e8279d7692de828b7959245b5da",
+    "wiki/log.md": "afd8de7e470138e2bb597fa0faa36201ccf31c73f698a9df97a6d40bbc3b17fd",
+    "wiki/meta/ledgers/claim-ledger.json": "40356059aece09977cc7ff681fe687dcc582a78e366ac7389fdbaa97545547c4",
+    "wiki/meta/ledgers/source-ledger.json": "2c8f15a1fd15beb56a8cf6802b1c71cfe56d1250771447c80bffa4b8590a5c71",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md": "0025183a7d9835cdbc36d2e0cb30c47dab626ec390854a23c5c4d2b90f13736f"
+  },
+  "modes": {
+    ".raw/.manifest.json": 511,
+    ".raw/captured/2a668e04a320a32a8e8bf2f99f40bb853e924230a8b29765e4857c744ec7acac.md": 384,
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/log.md": 511,
+    "wiki/meta/ledgers/claim-ledger.json": 384,
+    "wiki/meta/ledgers/source-ledger.json": 384,
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md": 384
+  },
+  "operation_id": "ingest-20261123-sbis-dialog-01a1d450-supplied",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

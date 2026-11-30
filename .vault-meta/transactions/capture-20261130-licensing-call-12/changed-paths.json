@@ -1,0 +1,18 @@
+{
+  "approval_sha256": "695089a9718001549f3dc0e0bf2f6945269a3e02347aa7d075be30e2500f93dd",
+  "bundle_sha256": "815e7c09cc468038c61ab490e283f0933a39d06bd9b910aa070ee25649ab568d",
+  "changed_paths": [
+    ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt"
+  ],
+  "expanded_bundle_sha256": "815e7c09cc468038c61ab490e283f0933a39d06bd9b910aa070ee25649ab568d",
+  "hashes": {
+    ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt": "da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a"
+  },
+  "modes": {
+    ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt": 384
+  },
+  "operation_id": "capture-20261130-licensing-call-12",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

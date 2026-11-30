@@ -1,0 +1,27 @@
+{
+  "approval_sha256": "a348b4cc217b54bc923d219d4a91e4185c2a602f7f67a182b1ad642622057f35",
+  "bundle_sha256": "a3cc303e0800cf57b84683a39ba5c0b0137e95d337ebcd6c58cb14ccd3f60e3b",
+  "changed_paths": [
+    "wiki/concepts/SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "expanded_bundle_sha256": "a3cc303e0800cf57b84683a39ba5c0b0137e95d337ebcd6c58cb14ccd3f60e3b",
+  "hashes": {
+    "wiki/concepts/SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680.md": "be84770d71887b8ea804ab1866a6310353280b2598470001e780ef22d11c4447",
+    "wiki/hot.md": "163481679679d437395f897a14489cc0c0eb21ef6e0a54b9eb85aaa80f135a0f",
+    "wiki/index.md": "b5d4477ec9f2245e196d29ef06ac0a0a2deb8b2a26d4477930f745de2a7da428",
+    "wiki/log.md": "f7675dd9f89b96a1eb8ab2ca1f2368c45fe107bf6d2fc31df0de69521d04876c"
+  },
+  "modes": {
+    "wiki/concepts/SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680.md": 420,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511
+  },
+  "operation_id": "save-1128680-restore-map",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

@@ -1,0 +1,45 @@
+{
+  "approval_sha256": "ae6d74c0c2be1fafdc54c4262910b1b291ecd0758a2cc43018586ed43f53bfdc",
+  "bundle_sha256": "273be9f417326fe84c937fafc0ba936aa7c9c286119e85356c90e932788a8d26",
+  "changed_paths": [
+    "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md",
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md",
+    "wiki/concepts/Loyalty-External-License-PremiumBonus-Registration-07282658.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    ".vault-meta/address-counter.txt",
+    ".raw/.manifest.json"
+  ],
+  "expanded_bundle_sha256": "cb7668fc98b15d814d751d43561aa1295aa03fb44ce43c082252088504a5be45",
+  "hashes": {
+    ".raw/.manifest.json": "d28aad2383ddc3cc7002f281bfb5a84427b08aefb918be705bc8f4350ed3e1a9",
+    ".vault-meta/address-counter.txt": "0f3d5add13e3e2b7d1387d7790fe16545c72cdd3d4d27dd5175de4322fae192b",
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md": "7c89a09562ee26873d8751cf4708b10003c3fe6c0d0e91d525d9b0ff69597b80",
+    "wiki/concepts/Loyalty-External-License-PremiumBonus-Registration-07282658.md": "d403a7f47db2bd836150f608a4a48cf2912d4c84efe15e63622cc96a63f2f2d2",
+    "wiki/hot.md": "e162bf9ab6fbe7256e4bcd5bedb8fd3cb01b928e70eacad1adbf416b5f7a519f",
+    "wiki/index.md": "a8db08d99b3af6844030cf957f207b1181fb4fc45cbb2136056dcd7518cab66c",
+    "wiki/log.md": "792c1c216e011fc27acdcbb209e781b30402929dcc4b7999916be400e95ccc5e",
+    "wiki/meta/ledgers/claim-ledger.json": "9b79bc6e13c45291a28b796fd132fc02a033ffbe95a5e712f9ab5b430ef09dbc",
+    "wiki/meta/ledgers/source-ledger.json": "90692ddf8513edaf3bede8a4561726ff864710cd6f70a2987e401dd3ee585095",
+    "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md": "dfe22c3140f01ce397849cdcb11dce1ea284a9920bb9943820cc725d17db757e"
+  },
+  "modes": {
+    ".raw/.manifest.json": 511,
+    ".vault-meta/address-counter.txt": 511,
+    "wiki/concepts/Loyalty-External-License-Customer-Selection-07282646.md": 384,
+    "wiki/concepts/Loyalty-External-License-PremiumBonus-Registration-07282658.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511,
+    "wiki/meta/ledgers/claim-ledger.json": 384,
+    "wiki/meta/ledgers/source-ledger.json": 384,
+    "wiki/sources/zvonok-loyalty-external-license-rework-recording-12.md": 384
+  },
+  "operation_id": "ingest-20261130-licensing-call-12",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

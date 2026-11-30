@@ -1,0 +1,45 @@
+{
+  "approval_sha256": "5c91887c85a509895099e4c66370e77864934ffdee495d9b1778fcdfecb8bb83",
+  "bundle_sha256": "736a92b10d6ced00a2068ab92b18073f408f6296cd27abb11373c601294de8e3",
+  "changed_paths": [
+    ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    ".vault-meta/address-counter.txt",
+    ".raw/.manifest.json"
+  ],
+  "expanded_bundle_sha256": "2dddc02d2a04054930e5908096c4cdab5afa1c187e1a4ad4f0ca56478c1f5b00",
+  "hashes": {
+    ".raw/.manifest.json": "03ca9c9e17fb7bc33875736b48580a78fdb20c0605a9684b793481aff748b437",
+    ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md": "70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa",
+    ".vault-meta/address-counter.txt": "b68cad9cd8e420a3e041a1b00ea41d0b5ae935301d48473a5636b9d1decebee8",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "9d0cd5c6dcc031c0da6cc733b83bb2082b17bfc41778758ed49064f25003daf6",
+    "wiki/hot.md": "0563b813a3368c07d274fc6283ca5b844525c07c3d2110e926cb9968a18d6ca8",
+    "wiki/index.md": "a943fe17defcb59c41daf3fee3550c805b93a84a16467f0521bdd19f4d273212",
+    "wiki/log.md": "86fad76eca1f661341b8d9591698e793c33d6113374b59c737e8cc0511109506",
+    "wiki/meta/ledgers/claim-ledger.json": "9adbc31c67cfd50f9abd4d96762b38ebf681383ea100bab788688a44a96c1e07",
+    "wiki/meta/ledgers/source-ledger.json": "2b6711d10e190ba084ff935a03e7f65405d61a1238a9f24e12f45e2a0a6d368b",
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md": "d6ce766edf53569e1cf3c48eca758f5220324234edeb1d813a013cf6dfc814d1"
+  },
+  "modes": {
+    ".raw/.manifest.json": 511,
+    ".raw/captured/70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa.md": 384,
+    ".vault-meta/address-counter.txt": 511,
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511,
+    "wiki/meta/ledgers/claim-ledger.json": 384,
+    "wiki/meta/ledgers/source-ledger.json": 384,
+    "wiki/sources/zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13.md": 384
+  },
+  "operation_id": "ingest-20261129-sbis-promocode-doc-review",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

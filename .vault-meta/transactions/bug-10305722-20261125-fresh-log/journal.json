@@ -1,0 +1,55 @@
+{
+  "applied": [
+    "wiki/concepts/ReferralLead-Create-Stub-False-Duplicate-10305722.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md"
+  ],
+  "approval_sha256": "a1602422e770e8150dfa1084c7de548ec3cc60cceab6ef2eae84a1984ff632d6",
+  "completed_epoch": 1795588289.0495243,
+  "created_epoch": 1795588288.8395925,
+  "expanded_bundle_sha256": "7dd4e5ebb39627c9a2c79762cdc4893c70250bf626aa54ff914546675f64788d",
+  "input_bundle_sha256": "7dd4e5ebb39627c9a2c79762cdc4893c70250bf626aa54ff914546675f64788d",
+  "operation_id": "bug-10305722-20261125-fresh-log",
+  "operation_type": "save",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 420,
+      "new_sha256": "937c116427de45a5a1dd13677174cdaa5f7dece5330afe254eb257cedb052a32",
+      "original_mode": 420,
+      "original_sha256": "057bd5846f6f61df6ca8edb89c5fd8bfe188c65c93ac28e001f584561708566c",
+      "path": "wiki/concepts/ReferralLead-Create-Stub-False-Duplicate-10305722.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "8785cbcf92150ae52c2ff383da83d30f42815da98e71f7c03e134bfae72331d6",
+      "original_mode": 511,
+      "original_sha256": "96e7d40c839ebd9f54de4db338efe074e9a86a711f278fe4a658857e9127b395",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "6d8ba7ce542cbb903bb9cd4e36375e3f27df851e7fc0252245136a73624bc439",
+      "original_mode": 511,
+      "original_sha256": "1721031208a7a3d163dea72891e7c8b9668d449babcf553560eefbc8553d9eed",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "48bd66b3c72eefacbc47a2a2b2fdc0130e596a8c4f9e7b7019d2082bb954a069",
+      "original_mode": 511,
+      "original_sha256": "01c2c216c5bff40c34a566cb0a0182552996d988bcd15581973f9c0cfcf57053",
+      "path": "wiki/log.md"
+    }
+  ]
+}
