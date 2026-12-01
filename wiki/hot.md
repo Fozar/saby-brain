@@ -62,6 +62,8 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 
 ## Active Threads
 
+- [[GetListWithStatsTotals-Client-Interrupt-Error-11273744]] — №11273744, 26.6104: ERROR «Ошибка при добавлении счетчиков» в логах fix-online — автотест обрывает запрос (client disconnect), а `except sbis.Error` в set_counters глушит ExecutionInterrupt как ordinary ошибку. Метод сам быстрый (74 мс). Решение: пробрасывать прерывание (паттерн create_stubs), правка не сделана, ждём одобрения. (status: analyzing)
+
 - [[Franchise-Threshold-Promotions-Sync-102912590]] — №102912590: обмен уже включает пороги; сквозной тест ждёт сборку с №102912580. Общие накопления через СДК — отдельные задачи. (status: developing)
 
 - [[ReferralProgram-Read-AgentGroup-Dump-11292167]] — №11292167, 26.6104: SIGSEGV в общем AgentGroupDecorator; в дампе self.params указывает не на фильтр текущего запроса. Фильтр локальный, регрессия изолированно красная/зелёная; штатный online ждёт SDK 266100. `68789701a0` запушен, [MR СБИС](https://online.sbis.ru/opendoc.html?guid=01a22ad1-282f-74e3-be77-7d11a3242ba0&client=3). (status: testing)
