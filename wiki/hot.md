@@ -62,6 +62,8 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 
 ## Active Threads
 
+- [[PromoCode-Design-Tab-Old-Design-11121561]] — №11121561, 26.6200: новый промокод, переход на вкладку Дизайн — вкладка рисуется по ответу Create, где SiteId=None (сайт создаётся только при первом Update) → старый брендбук. Корень в core.py `create_design`. Вариант А: сайт в Create (рекомендуется), Б: не слать ThemeData. Ждём одобрения. (status: analyzing)
+
 - [[GetListWithStatsTotals-Client-Interrupt-Error-11273744]] — №11273744, 26.6104: ERROR «Ошибка при добавлении счетчиков» в логах fix-online — автотест обрывает запрос (client disconnect), а `except sbis.Error` в set_counters глушит ExecutionInterrupt как ordinary ошибку. Метод сам быстрый (74 мс). Решение: пробрасывать прерывание (паттерн create_stubs), правка не сделана, ждём одобрения. (status: analyzing)
 
 - [[Franchise-Threshold-Promotions-Sync-102912590]] — №102912590: обмен уже включает пороги; сквозной тест ждёт сборку с №102912580. Общие накопления через СДК — отдельные задачи. (status: developing)
