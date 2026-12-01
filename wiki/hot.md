@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-11-30
+updated: 2026-12-01
 tags:
   - meta
   - hot-cache
@@ -66,7 +66,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 
 - [[ReferralProgram-Read-AgentGroup-Dump-11292167]] — №11292167, 26.6104: SIGSEGV в общем AgentGroupDecorator; в дампе self.params указывает не на фильтр текущего запроса. Фильтр локальный, регрессия изолированно красная/зелёная; штатный online ждёт SDK 266100. `68789701a0` запушен, [MR СБИС](https://online.sbis.ru/opendoc.html?guid=01a22ad1-282f-74e3-be77-7d11a3242ba0&client=3). (status: testing)
 
-- [[SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680]] — №1128680, 26.6102: партнёр на 51XX, владелец на 61XX. Откат СДК запушен: b9c1ba6f3. Онлайн не меняли. test-core-and-service: 1234 теста, 1 пропуск, без падений. Доброска не создана, стенд не проверен. (status: developing) Соседний вызов Bonus.ReadSettings локально убран по ревью !28345; второй откат запушен отдельным коммитом 1a9b03dce. Возврат правок: GetDescription — №110512550; ReadSettings — №1128632.
+- [[SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680]] — №1128680, 26.6102: партнёр на 51XX, владелец на 61XX. Откат СДК запушен: b9c1ba6f3. Онлайн не меняли. test-core-and-service: 1234 теста, 1 пропуск, без падений. Доброска не создана, стенд не проверен. (status: developing) Соседний вызов Bonus.ReadSettings локально убран по ревью !28345; второй откат запушен отдельным коммитом 1a9b03dce. Возврат правок в 26.6200 выполнен 01.12 одним коммитом `56f8d40f3` (MR !28401) под №110512550.
 
 - [[Loyalty-Marketing-Website-Visitor-Events-10141413]] — №10141413, 26.6100: 25.11 Олег Гайдабура подтвердил готовность событий; логи test-online зафиксировали `Trigger.Notify/4` для `Visitor.ProductChecked` (UUID 01a211ef, 153ms, 200 OK); PersonId в payload не виден в логах Trigger.Notify, структура уточняется; срок 28.11 (status: developing)
 
@@ -92,7 +92,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 - [[Bonus-Revenue-Widget-Registry-Mismatch-09291283]] — №09291283, 26.6100: разная сумма выручки в виджете «Доля выручки» и реестре Бонусы/Клиенты (Лотус/ПандаОптика); проверка на дубль по вопросу Матушева: дубля нет, цифры считаются из разных источников; ждёт разбора (status: analyzing)
 
 
-- [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6100: доброска в online и СДК; логи 26.11: 210 Б доходят до обеих точек, но online отдаёт общий текст. SELECT на test-online подтвердил: «10%» активна и без ограничения срока, но не привязана к типу карты №2 ни у владельца, ни у партнёра. Когда изменилась настройка, не установлено; откат не вернёт связь (status: developing)
+- [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6200: правки возвращены в СДК после откачки по №1128680: коммит `56f8d40f3`, MR !28401 в rc-26.6200; online `/3` уже в ветке. test-core-and-service: 1270 тестов, 1 пропуск, без падений. Доп-правка СБИС не создана, стенд не проверен (status: developing)
 
 - [[PromoCode-License-Purchase-Count-111712254]] — №111712254, 26.6100: количество новых лицензий при долге исправлено; коммит 0799b99099 запушен, MR СБИС [01a1eae7], GitLab !154670–!154675; локальные тесты пропущены по решению пользователя, внешний CI pending (status: testing)
 

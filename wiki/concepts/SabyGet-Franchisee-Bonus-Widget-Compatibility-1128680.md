@@ -31,5 +31,5 @@ related:
 
 ## Возврат правок после отката
 
-- GetDescription (LoyaltyProgram.GetDescriptionBySalePointV2) — [№110512550](https://dev.saby.ru/opendoc.html?guid=01a1abd7-5416-7473-8d63-0b46d724f232&client=3).
-- Bonus.ReadSettings — [№1128632](https://dev.saby.ru/opendoc.html?guid=01a2213f-9eec-79ee-9a95-2f71027292b1&client=3).
+- GetDescription (LoyaltyProgram.GetDescriptionBySalePointV2) — [№110512550](https://dev.saby.ru/opendoc.html?guid=01a1abd7-5416-7473-8d63-0b46d724f232&client=3). Возвращено 01.12 в rc-26.6200: коммит `56f8d40f3`, MR !28401.
+- Bonus.ReadSettings — [№1128632](https://dev.saby.ru/opendoc.html?guid=01a2213f-9eec-79ee-9a95-2f71027292b1&client=3). Возвращено 01.12 вместе с GetDescription одним коммитом `56f8d40f3` под №110512550, отдельной доп-правки по №1128632 нет.
