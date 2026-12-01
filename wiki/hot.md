@@ -94,7 +94,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 - [[Bonus-Revenue-Widget-Registry-Mismatch-09291283]] — №09291283, 26.6100: разная сумма выручки в виджете «Доля выручки» и реестре Бонусы/Клиенты (Лотус/ПандаОптика); проверка на дубль по вопросу Матушева: дубля нет, цифры считаются из разных источников; ждёт разбора (status: analyzing)
 
 
-- [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6200: правки возвращены в СДК после откачки по №1128680: коммит `56f8d40f3`, [MR СБИС 01a2311c](https://online.sbis.ru/opendoc.html?guid=01a2311c-b450-7ec3-8bbb-2c180c2d73cb&client=3), GitLab !28402-!28405; online `/3` уже в ветке. test-core-and-service: 1270 тестов, 1 пропуск, без падений. Стенд не проверен (status: developing)
+- [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6200: правки возвращены в СДК после откачки по №1128680: коммит `56f8d40f3`, [MR СБИС 01a2311c](https://online.sbis.ru/opendoc.html?guid=01a2311c-b450-7ec3-8bbb-2c180c2d73cb&client=3), GitLab !28402-!28405; online `/3` уже в ветке. test-core-and-service: 1270 тестов, 1 пропуск, без падений. !28405 в 27.1100 конфликтует (Responsible_Autofix), возврат смёржен в `27.1100/bugfix/aatimoshenko/110512550` (`ef8bb9f33`, запушена), MR за ней не создан. Стенд не проверен (status: developing)
 
 - [[PromoCode-License-Purchase-Count-111712254]] — №111712254, 26.6100: количество новых лицензий при долге исправлено; коммит 0799b99099 запушен, MR СБИС [01a1eae7], GitLab !154670–!154675; локальные тесты пропущены по решению пользователя, внешний CI pending (status: testing)
 
