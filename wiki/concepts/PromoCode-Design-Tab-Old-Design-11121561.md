@@ -82,7 +82,9 @@ worktree `.local/share/opencode/worktree/642bc6/11121561-design-tab`.
 1. ~~Одобрение решения~~ (01.12, вариант А).
 2. ~~Ветка от `origin/rc-26.6200`~~.
 3. ~~Регресс-тесты~~ — красные до фикса, зелёные после.
-4. Коммит и пуш по одобрению, MR по регламенту (СБИС-документ), ответ Ютман про перенос создания сайта в Create.
+4. ~~Коммит и пуш, MR по регламенту~~ (01.12): коммит `1b0cbe7cb3`, MR-документ СБИС
+   https://online.sbis.ru/opendoc.html?guid=01a23152-6224-7c2d-acba-a06d4fd56ec7&client=3,
+   GitLab !155999-!156006 (приложение online).
 5. Проверка на стенде после доброски: сценарий QA из задачи.
 
 ## Ссылки
@@ -90,3 +92,4 @@ worktree `.local/share/opencode/worktree/642bc6/11121561-design-tab`.
 - Задача: https://online.sbis.ru/opendoc.html?guid=01a1ce51-c233-757e-8efa-b931eeaee18b&client=3
 - Исходная ТР: №09234630 https://online.saby.ru/opendoc.html?guid=01a0cd66-19fe-711a-a425-6fb43e1a9c21&client=3, [[PromoCode-Design-Constructor]]
 - Поручение Ютман «Исправление ошибок по Дизайну ДК»: https://online.sbis.ru/opendoc.html?guid=01a1aa9e-5411-7edb-9f52-1f4cbcd5b8d3&client=3
+- MR: https://online.sbis.ru/opendoc.html?guid=01a23152-6224-7c2d-acba-a06d4fd56ec7&client=3 (коммит `1b0cbe7cb3`)
