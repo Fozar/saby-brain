@@ -619,3 +619,4 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[getting-started
 
 - [[PromoCode-Design-Title-Logo-Missing-11122177]] — №11122177, 26.6200: у ТП 285 в источнике нет логотипа (FsLogo пуст, Landing содержит баннер); заголовок — отдельный дефект Name вместо Title (status: developing)
 - [[PromoCode-Design-Tab-Old-Design-11121561]] — №11121561, 26.6200: у нового промокода вкладка Дизайн рисуется по ответу Create, где SiteId=None (сайт создаётся только при первом Update) — показывается старый брендбук. Корень в price-formation; Фикс (вариант А, одобрен): сайт создаётся в create_design, Update — fallback. Тесты 10/10 red/green, регресс 178 OK, pylint 10/10. Коммит 1b0cbe7cb3 запушен, MR СБИС 01a23152 (!155999-!156006). Ждёт ревью. (status: testing)
+- [[Claude-Code-WSL-French-Proxy]] — Claude Code в Ubuntu WSL 2 через французский прокси 78.24.248.211:3128: установлен 2.1.333, SHA-256 сверен, клиент не запускался; изоляция проверена (status: developing)
