@@ -1,0 +1,42 @@
+{
+  "approval_sha256": "57037adb4456ab7629d845a9b0bafa3488c31144be456726fed65a6857b24fc8",
+  "bundle_sha256": "9c124ecf70799732e175e32086527f32e33d664d1322812de795546a0e2e8011",
+  "changed_paths": [
+    "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    ".vault-meta/address-counter.txt",
+    ".raw/.manifest.json"
+  ],
+  "expanded_bundle_sha256": "31d6557d57f75ff128fa7b9c77ec25dd95cd255f5ca06bc6d582f7a3575a87a0",
+  "hashes": {
+    ".raw/.manifest.json": "f3b9723610651fb85f6a84e2b9c58666e9fc3c440414dd042c9663dbf9270bec",
+    ".vault-meta/address-counter.txt": "f807fe6dc767be2e7021d41540114b33b30fa7784f6de5521251f23a3eb66468",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": "daa56d2166d73fcfb97c852ff3e5f3c7305b65b5cfb0215717a324cf122742e2",
+    "wiki/hot.md": "0da23bd62fe62a5bcabe3f94555803f62c1bcd44387017e5568d3b8e0ba5d6a3",
+    "wiki/index.md": "0334757bede924a964eeefcdfbb5607fa9def3b09e1a1ee18f12cbb438209f5b",
+    "wiki/log.md": "d7cd204d164a63b1901a9c9ec4dc8c7ae580cdeb62ffa53a7d7a6d6b457cee4c",
+    "wiki/meta/ledgers/claim-ledger.json": "72b7649a49274e7d11e7748e90433366ee26a0b092b37ad75d5293a9be51d336",
+    "wiki/meta/ledgers/source-ledger.json": "8a42c518e26c2712ad1e1d588ce773afa71625bb13f9dec2eb9bce3917a770f4",
+    "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md": "ee4296078d8ae6273e89c97a10e4b7f1aa0a060c1ab82127da55e57b25052a0f"
+  },
+  "modes": {
+    ".raw/.manifest.json": 511,
+    ".vault-meta/address-counter.txt": 511,
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md": 384,
+    "wiki/hot.md": 511,
+    "wiki/index.md": 511,
+    "wiki/log.md": 511,
+    "wiki/meta/ledgers/claim-ledger.json": 384,
+    "wiki/meta/ledgers/source-ledger.json": 384,
+    "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md": 384
+  },
+  "operation_id": "ingest-20261202-promocode-doc-iteration",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

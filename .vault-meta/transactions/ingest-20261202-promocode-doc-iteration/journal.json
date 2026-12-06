@@ -1,0 +1,106 @@
+{
+  "applied": [
+    "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md",
+    "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+    "wiki/index.md",
+    "wiki/hot.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    ".vault-meta/address-counter.txt",
+    ".raw/.manifest.json"
+  ],
+  "approval_sha256": "57037adb4456ab7629d845a9b0bafa3488c31144be456726fed65a6857b24fc8",
+  "completed_epoch": 1796197723.5955389,
+  "created_epoch": 1796197723.175555,
+  "expanded_bundle_sha256": "31d6557d57f75ff128fa7b9c77ec25dd95cd255f5ca06bc6d582f7a3575a87a0",
+  "in_flight": null,
+  "input_bundle_sha256": "9c124ecf70799732e175e32086527f32e33d664d1322812de795546a0e2e8011",
+  "operation_id": "ingest-20261202-promocode-doc-iteration",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "ee4296078d8ae6273e89c97a10e4b7f1aa0a060c1ab82127da55e57b25052a0f",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "daa56d2166d73fcfb97c852ff3e5f3c7305b65b5cfb0215717a324cf122742e2",
+      "original_mode": 384,
+      "original_sha256": "e01b98ff75388951a729cff1ec3b669d52cafc209703d045947cdfe92e7c4309",
+      "path": "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "0334757bede924a964eeefcdfbb5607fa9def3b09e1a1ee18f12cbb438209f5b",
+      "original_mode": 511,
+      "original_sha256": "16e23a7e9ef6957586a5c38323cb90f449539776bb9caa56f4cee69a81dfec4f",
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "0da23bd62fe62a5bcabe3f94555803f62c1bcd44387017e5568d3b8e0ba5d6a3",
+      "original_mode": 511,
+      "original_sha256": "c301e41d2b000dd446012bbb1a506a92c9c5ec32a60673de99cf135afcb11033",
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0004.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "d7cd204d164a63b1901a9c9ec4dc8c7ae580cdeb62ffa53a7d7a6d6b457cee4c",
+      "original_mode": 511,
+      "original_sha256": "1b56de2aa437bcfe2a12848d6256d4949fb4f12805a898c70c62b093b3b4149a",
+      "path": "wiki/log.md"
+    },
+    {
+      "backup": "0005.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "8a42c518e26c2712ad1e1d588ce773afa71625bb13f9dec2eb9bce3917a770f4",
+      "original_mode": 384,
+      "original_sha256": "90692ddf8513edaf3bede8a4561726ff864710cd6f70a2987e401dd3ee585095",
+      "path": "wiki/meta/ledgers/source-ledger.json"
+    },
+    {
+      "backup": "0006.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "72b7649a49274e7d11e7748e90433366ee26a0b092b37ad75d5293a9be51d336",
+      "original_mode": 384,
+      "original_sha256": "9b79bc6e13c45291a28b796fd132fc02a033ffbe95a5e712f9ab5b430ef09dbc",
+      "path": "wiki/meta/ledgers/claim-ledger.json"
+    },
+    {
+      "backup": "0007.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "f807fe6dc767be2e7021d41540114b33b30fa7784f6de5521251f23a3eb66468",
+      "original_mode": 511,
+      "original_sha256": "0f3d5add13e3e2b7d1387d7790fe16545c72cdd3d4d27dd5175de4322fae192b",
+      "path": ".vault-meta/address-counter.txt"
+    },
+    {
+      "backup": "0008.original",
+      "mode": "replace",
+      "new_mode": 511,
+      "new_sha256": "f3b9723610651fb85f6a84e2b9c58666e9fc3c440414dd042c9663dbf9270bec",
+      "original_mode": 511,
+      "original_sha256": "d28aad2383ddc3cc7002f281bfb5a84427b08aefb918be705bc8f4350ed3e1a9",
+      "path": ".raw/.manifest.json"
+    }
+  ]
+}

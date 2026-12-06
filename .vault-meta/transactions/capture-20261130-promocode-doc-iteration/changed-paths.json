@@ -1,0 +1,18 @@
+{
+  "approval_sha256": "f8463bc802cbe04bc0ae2f6ad600c50b7762d8febf89ba4be40e0c4a0081e5c6",
+  "bundle_sha256": "3d0aaf265bd16e285b0bb8d0cf63fb795a6bd7fc85eb41aa0427aa16487689f0",
+  "changed_paths": [
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md"
+  ],
+  "expanded_bundle_sha256": "3d0aaf265bd16e285b0bb8d0cf63fb795a6bd7fc85eb41aa0427aa16487689f0",
+  "hashes": {
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md": "a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851"
+  },
+  "modes": {
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md": 384
+  },
+  "operation_id": "capture-20261130-promocode-doc-iteration",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

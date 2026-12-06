@@ -1,0 +1,18 @@
+{
+  "address_requests": [],
+  "expected_hashes": {
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md": null
+  },
+  "operation_id": "capture-20261130-promocode-doc-iteration",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction.v1",
+  "source_manifest_updates": {},
+  "writes": [
+    {
+      "content_file": "/mnt/c/Users/aa.timoshenko/PycharmProjects/claude-obsidian/inbox/Совещание 30.11.26 Итерация по документации.md",
+      "mode": "create",
+      "path": ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md",
+      "sha256": "a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851"
+    }
+  ]
+}

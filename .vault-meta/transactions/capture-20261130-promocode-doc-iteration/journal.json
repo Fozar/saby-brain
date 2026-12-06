@@ -1,0 +1,26 @@
+{
+  "applied": [
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md"
+  ],
+  "approval_sha256": "f8463bc802cbe04bc0ae2f6ad600c50b7762d8febf89ba4be40e0c4a0081e5c6",
+  "completed_epoch": 1796197552.5553806,
+  "created_epoch": 1796197552.465619,
+  "expanded_bundle_sha256": "3d0aaf265bd16e285b0bb8d0cf63fb795a6bd7fc85eb41aa0427aa16487689f0",
+  "in_flight": null,
+  "input_bundle_sha256": "3d0aaf265bd16e285b0bb8d0cf63fb795a6bd7fc85eb41aa0427aa16487689f0",
+  "operation_id": "capture-20261130-promocode-doc-iteration",
+  "operation_type": "capture",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md"
+    }
+  ]
+}

@@ -212,6 +212,7 @@
     "wiki/sources/zvonok-musohranov-timoshenko-2026-06-30.md": "c-000148",
     "wiki/sources/zvonok-musohranov-timoshenko-2026-07-22.md": "c-000203",
     "wiki/sources/zvonok-musohranov-timoshenko-2026-07-23.md": "c-000210",
+    "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md": "c-000299",
     "wiki/sources/zvonok-sveshnikov-timoshenko-stage-tracking-2026-07-29.md": "c-000222",
     "wiki/sources/zvonok-tim-sveshnikov-mihel-referral-history-ui-2026-07-29.md": "c-000228",
     "wiki/sources/zvonok-tim-sveshnikov-referral-history-buttons-2026-07-29.md": "c-000227",
@@ -345,6 +346,19 @@
       ],
       "sha256": "70e624ea9c7a5cfacdee9d9a776e437119f5798edb565d74dff3b8ec9c5e66fa",
       "status": "ingested"
+    },
+    ".raw/captured/a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851.md": {
+      "hash": "a634766234f64f2ddd66fcad8fabe12ec585a32bc86345b69770686e96f65851",
+      "ingested_at": "2026-12-02",
+      "pages_created": [
+        "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md"
+      ],
+      "pages_updated": [
+        "wiki/concepts/PromoCode-Algorithms-Processes-Documentation-11028176.md",
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     },
     ".raw/captured/da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a.txt": {
       "hash": "da48e57d388647f4cd52e5802e0bdaa92b5721eac85556ffbe42a099bbf3c63a",

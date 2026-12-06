@@ -472,7 +472,61 @@
           "relation": "supports"
         }
       ]
+    },
+    "clm-promocode-doc-iteration-1130-transfer": {
+      "text": "На встрече 30.11 Мусохранов и Тимошенко договорились доправить документацию промокодов и перенести пункт №11028176 в декабрь.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-02",
+      "notes": "13:29 и 13:34. Договорённость из разговора, перенос в СБИС не проверялся; новый срок не назван.",
+      "evidence": [
+        {
+          "source_id": "src-38d1c718e234240b01a2",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-promocode-doc-iteration-1130-priority": {
+      "text": "По Мусохранову, главный приоритет документации промокодов — выдача промокодов, затем синхронизация; применение описывать минимально.",
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-02",
+      "notes": "13:31–13:32. Порядок изложения (сверху вниз или от важного) остался спорным.",
+      "evidence": [
+        {
+          "source_id": "src-38d1c718e234240b01a2",
+          "relation": "supports"
+        }
+      ]
+    },
+    "clm-promocode-doc-iteration-1130-save": {
+      "text": "В описании сохранения промокода должно быть главное: предложение купить в долг при неоплаченной лицензии, продолжение сохранения при недоступном биллинге, атомарность сохранения и запись изменений в историю.",
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "high",
+      "location": {
+        "path": "wiki/sources/zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30.md",
+        "anchor": null
+      },
+      "reviewed_at": "2026-12-02",
+      "notes": "13:14–13:19. Замечание к тексту; поведение кода на встрече не проверяли.",
+      "evidence": [
+        {
+          "source_id": "src-38d1c718e234240b01a2",
+          "relation": "supports"
+        }
+      ]
     }
   },
-  "generated_at": "2026-11-09T09:00:00Z"
+  "generated_at": "2026-12-02T07:48:15Z"
 }

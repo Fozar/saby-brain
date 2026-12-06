@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-12-01
+updated: 2026-12-02
 tags:
   - meta
   - hot-cache
@@ -14,6 +14,18 @@ related:
 ---
 
 # Recent Context
+
+## 2026-12-02 — План декабря: у каждой задачи план и вопросы с адресатами
+
+[[Loyalty-December-2026-WorkPlan]]: на 14 страницах задач появились разделы «Что делать» (шаги и критерий «готово»), «Открытые вопросы» (таблица «вопрос → кому → блокирует ли») и короткий roadmap. На обзорной странице — сводка вопросов по людям. Код сверен с `origin/rc-27.1100`, прочитаны ТЗ трёх проектов (франшиза, лицензирование, SabyHotel). Главное: лицензии переехали в `LoyaltyCommon`/`LoyaltyOnline`, кеш `PriceFormation.LicenseState`, `GetLicenseInfo` пока заглушка; запрет франшизы для накопительных в 27.1100 сужен до GIFT/LIMIT; №102912590 — доработка с демонстрацией, а не консультация. Больше всего вопросов к Матюшеву (9 задач).
+
+## 2026-12-02 — Документация промокодов: итерация с Мусохрановым
+
+[[zvonok-musokhranov-timoshenko-promocode-doc-iteration-2026-11-30]] · №11028176. Карточка промокода «по существу верна, но коряво»: сгруппировать настройки, в сохранении оставить главное (купить в долг, сбой биллинга не блокирует, атомарность, история), переписать оформление, удаление — матрицей. Приоритет декабря — выдача, затем синхронизация. Пункт переносится в декабрь.
+
+## 2026-12-02 — План декабря: страницы по 14 задачам
+
+[[Loyalty-December-2026-WorkPlan]]: 14 задач (без выпуска версий и оргработ), 10 новых страниц с поверхностным анализом. Группы: лицензии (№12016980 + №12022738 вместе, №07169702 — кеш), франшиза (№10263582 + №113010667 в одном `_check_franchise_rules`, №102912590), реестры продаж (№11303295, №12167452, №08244789). Ранние сроки: документация 12.12, Saby Hotel №10051643 — 25.12. Два пункта перенесены из ноября из-за лицензирования — риск повтора.
 
 ## 2026-12-02 — Claude Code в WSL через французский прокси
 
@@ -65,8 +77,17 @@ related:
 SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s3cld/s3srv/s3mod), JSON-RPC. DB: `ВидЦеныДокумент` (события лояльности), `Карта` (ДК/промокод). DWC: `workflow2`.
 
 ## Active Threads
+- [[ReferralLead-CreateLead-NoSalesSources-12039290]] — №12039290, срок 06.02.2027: при создании реферальной заявки брать номер и дату сделки через Лид.Прочитать, убрать GetLeadByPartner из CreateLeadByPartner. Заведена 03.12 по ошибке [[ReferralProgram-GetLead-NotPartnerLead-05184093|№05184093]] (там же предложено ErrorMsg → предупреждение). Код не писали. (status: developing)
 
-- [[PromoCode-Design-Tab-Old-Design-11121561]] — №11121561, 26.6200: новый промокод, переход на вкладку Дизайн — вкладка рисуется по ответу Create, где SiteId=None (сайт создаётся только при первом Update) → старый брендбук. Корень в core.py `create_design`. Вариант А одобрен: сайт создаётся в create_design (хелпер _copy_design_site, Update остался fallback). Тесты: красный→зелёный 10/10, регресс промокодов 178 OK, pylint 10/10. Коммит 1b0cbe7cb3, [MR СБИС 01a23152](https://online.sbis.ru/opendoc.html?guid=01a23152-6224-7c2d-acba-a06d4fd56ec7&client=3), GitLab !155999-!156006. Ждёт ревью и доброски. (status: testing)
+- [[PromoCode-SaleList-Iterative-Slow-11303295]] — №11303295 реестр продаж промокодов: [MR !156172](https://git.sbis.ru/warehouse/price-formation/-/merge_requests/156172) открыт; 04.12 RecordSet.Extend и подстройка блока только по первому блоку (замечание ревьюбота) запушены amend-ом; затем бюджет времени 1 с и подстройка блока только при «Все», вынесено в `IterativeMultiBlockMixin` (подключён только к промокодам) — `67b48bdf41`; тесты ждут CI / сборки на SDK 271000.
+
+- [[DWC-Card-HandleChangeData-Downtime-1129147]] — №1129147, бой: простаивающий сценарий DWC Card.HandleChangeData — следствие очередей в discount-cards (медленный SDK-метод с 6100). Исправляет Омельяненко в №1129469 (MR 113012003 выполнен). Наш код не трогаем; предложено перевести/закрыть. (status: analyzing)
+
+- [[Loyalty-December-2026-WorkPlan]] — план декабря, 14 задач; 02.12 у каждой страницы есть «Что делать» и вопросы с адресатами, сводка по людям на обзорной. Новые страницы (status: analyzing): [[Loyalty-License-Client-Window-Missing-Licenses-12016980|№12016980]], [[Loyalty-License-Client-Add-To-Sale-12022738|№12022738]], [[Loyalty-License-Cache-Partial-Update-07169702|№07169702]], [[CumulativeGift-Franchise-Partners-Condition-10263582|№10263582]], [[PromoCode-Franchise-Partners-Condition-113010667|№113010667]], [[PromoCode-SaleList-Iterative-Slow-11303295|№11303295]], [[Promotion-GetList-SalePoint-CompositeKey-08244789|№08244789]], [[PromoCode-Nomenclature-Card-Description-05266768|№05266768]], [[SabyHotel-Accommodation-Period-History-Description-10051643|№10051643]], [[ReferralPartner-Delete-New-Request-06094170|№06094170]]. Код не писали.
+
+- [[Promotion-Sale-List-Stamps-In-Common-Registry-12167452]] — №12167452, веха 27.1100: продажи только со штампиками видны в общем реестре акций и итогах; условие по Stamps в get_sale_list/get_sale_totals/fill_sale_totals не учитывает выбранную акцию. Оценка без ИИ ~1,5 дня. (status: analyzing)
+
+- [[PromoCode-Design-Tab-Old-Design-11121561]] — №11121561, перенесена в 6211: вкладка Дизайн нового промокода рисуется брендбуком (в Create нет SiteId). 02.12 по ленте MR (Матюшев, Ютман) — вариант Б: под фичей Create не отдаёт ThemeData. Ветка 26.6211/bugfix/aatimoshenko/11121561, коммит e951f76f0f (после ревьюбота) запушен, ветка подставляется в MR 01a23152, тесты зелёные (8/8, красный без фикса, регресс OK); фронт (Config.ts createRecord) должен доработать Ютман. Ждём фронт Ютман, проверять вместе. (status: developing)
 
 - [[GetListWithStatsTotals-Client-Interrupt-Error-11273744]] — №11273744, 26.6104: ERROR «Ошибка при добавлении счетчиков» в логах fix-online — автотест обрывает запрос (client disconnect), а `except sbis.Error` в set_counters глушит ExecutionInterrupt как ordinary ошибку. Метод сам быстрый (74 мс). Решение: пробрасывать прерывание (паттерн create_stubs), правка не сделана, ждём одобрения. (status: analyzing)
 
@@ -97,7 +118,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 
 - [[ReferralProgram-Offer-Details-BL-Calls-10224706]] — №10224706, 27.1100: FutureInvoke в начале Read, get в конце, без helper-функций; коммит 0602ef4b68, MR СБИС [01a1ed89], GitLab !154708–!154709; 11/387 тестов OK, pylint R0915 56/50 (status: developing)
 
-- [[Bonus-Revenue-Widget-Registry-Mismatch-09291283]] — №09291283, 26.6100: разная сумма выручки в виджете «Доля выручки» и реестре Бонусы/Клиенты (Лотус/ПандаОптика); проверка на дубль по вопросу Матушева: дубля нет, цифры считаются из разных источников; ждёт разбора (status: analyzing)
+- [[Bonus-Revenue-Widget-Registry-Mismatch-09291283]] — №09291283, 27.1100: виджет «Доля выручки» ≠ итог выручки реестра Бонусы/Клиенты; три известные причины (безымянные ДК №04228789, период заказа, возвраты), своего дефекта нет — ждёт решения: связать с №04228789 или закрыть (status: analyzing)
 
 
 - [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6200: правки возвращены в СДК после откачки по №1128680: коммит `56f8d40f3`, [MR СБИС 01a2311c](https://online.sbis.ru/opendoc.html?guid=01a2311c-b450-7ec3-8bbb-2c180c2d73cb&client=3), GitLab !28402-!28405; online `/3` уже в ветке. test-core-and-service: 1270 тестов, 1 пропуск, без падений. !28405 в 27.1100 конфликтует (Responsible_Autofix), возврат смёржен в `27.1100/bugfix/aatimoshenko/110512550` (`ef8bb9f33`, запушена), MR за ней не создан. Стенд не проверен (status: developing)
@@ -112,7 +133,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 
 - [[BonusProgram-Profit-Type-Change-Block-10306450]] - №10306450, 26.6200 без фичи: проверка теперь бросает обычный sbis.Warning вместо подтверждаемого; стенд SDK 266200 собран, тесты 3/3 + общий прогон (ошибки только инфраструктурные); коммит 1841af344a, MR [01a1ed4c] (!154697-!154701) (status: testing) Sonar !154697: 70 предупреждений по 35 неизменённым строкам en.json; публикация отчёта получила HTTP 414, Jenkins UNSTABLE. Изменения en.json сняты, коммит a5afa94f4b запушен; повторный Sonar не проверен.
 
-- [[PromoCode-Algorithms-Processes-Documentation-11028176]] — №11028176: по [[zvonok-alyabushev-timoshenko-promocode-doc-review-2026-11-13|ревью 13.11]] обновлены «Базовые объекты» и «Модель данных» в docs/promocodes/general-mechanisms.md. Разведены акция применения и условие выдачи за покупку. Карточка сверена по Федько и Алябушеву, без «Валидации»; смена вида активности расходится с постановкой. В БЗ не опубликовано (status: developing)
+- [[PromoCode-Algorithms-Processes-Documentation-11028176]] — №11028176: 02.12 локально переписаны карточка (создание, сохранение, удаление, виды) и реестр промокодов по требованиям «Общей структуры» и ревью; исправлен сбой биллинга в общих механизмах. Дальше — перенос в БЗ, затем выдача. Срок 12.12 (status: developing)
 
 - [[Loyalty-License-Dispatcher-PromoCode-Migration-09281060]] — №09281060: промокоды и карты переведены на новый механизм проверки лицензий в 26.6100 (13.11, MR !154382–!154387), сбой связи с биллингом больше не блокирует операцию; QA проверил 17–18.11, исполнитель 20.11, задача «Выполнение завершено успешно»; найденная при проверке ошибка №111712254 исправлена 18.11 (!154670–!154675); итоги пункта плана сформированы (status: testing)
 
@@ -136,7 +157,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 - [[PromoCode-Gift-Choice-Description-10127356]] — №10127356, 26.6100: оформлен MR (документ [01a19ffa](https://online.sbis.ru/opendoc.html?guid=01a19ffa-bc84-70ef-a76e-f96c038c9d70&client=3), коммит b057825256, !153497-!153499; замечание reviewbot закрыто) (status: testing)
 
 - [[PromoCode-Generation-Timeout-20000-10304201]] — №10304201, 26.6100: таймаут генерации 20 000 кодов; фикс таймаута, индекса CaseInsensitiveUniqueNumber и общего таймаута на чанк (по ревью бота), коммит 9aa8bfcc66, MR !153448-!153450 (status: testing)
-- [[ReferralLead-Create-Stub-False-Duplicate-10305722]] — №10305722, 26.6100: свежие логи 25.11 подтвердили возврат существующей сделки без напоминания: CRM не нашла сотрудника. Наш create_lead подавляет дубль корешка; вариант 5 подготовлен в worktree, без коммита, нужна проверка реализации. (status: analyzing)
+- [[ReferralLead-Create-Stub-False-Duplicate-10305722]] — №10305722, веха перенесена в 26.6200 (срок 05.12): вариант 5 (корешок заведён до вызова CRM = дубль) готов в worktree и проверен, CRM подтвердила, что явного признака дубля нет; осталось перенести на rc-26.6200, прогнать тесты, коммит и MR. (status: analyzing)
 
 - **Рефакторинг LoyaltyReferral**: [[LoyaltyReferral-Refactoring-Ideas]] — 30.10: сохранены идеи по пяти степеням вмешательства; оффер, участие партнёра, заявка, вознаграждение. Приоритет: служебный API → общие правила → отдельная заявка. Это предложения, реализация не начата.
 
