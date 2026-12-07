@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-12-02
+updated: 2026-12-07
 tags:
   - meta
   - hot-cache
@@ -14,6 +14,10 @@ related:
 ---
 
 # Recent Context
+
+## 2026-12-07 — Звонки Saby и Hex: исследование интеграции
+
+[[Saby-Calls-Hex-Integration-Research]]: звонки Saby построены на Jitsi (окно `meet.saby.ru/meet/<roomId>`, P2P выключен, отдельная аудиодорожка на участника), события «сменился говорящий» нет, всё состояние в `window.store` (помечено debug). Hex (`anomalyco/hex`) ловит звонок по микрофону и списку сайтов, Saby в нём нет; говорящих берёт из UI Automation, у Saby это не сработает (canvas). Плагинов в Hex нет. Рекомендация: расширение на meet.saby.ru → native messaging → Hex. Серверную расшифровку Saby не используем. Дальше — согласование и диагностический звонок.
 
 ## 2026-12-02 — План декабря: у каждой задачи план и вопросы с адресатами
 
@@ -77,6 +81,10 @@ related:
 SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s3cld/s3srv/s3mod), JSON-RPC. DB: `ВидЦеныДокумент` (события лояльности), `Карта` (ДК/промокод). DWC: `workflow2`.
 
 ## Active Threads
+- [[Loyalty-License-Client-Window-Missing-Licenses-12016980]] — №12016980, 27.1100, приоритет (розница в декабре): метод `LoyaltyLicense.GetMissingLicenses(SalePointList) → TEXT[]` по кешу лицензий в LoyaltyCommon. Код и 10 тестов в ветке `27.1100/feature/aatimoshenko/12016980`, коммит `b13d80064c` запушен, [MR СБИС 01a24fe7](https://online.sbis.ru/opendoc.html?guid=01a24fe7-feaf-7fa4-9e5d-8c9df3d2de7f&client=3), GitLab !156399–!156400; тесты OK на SDK 271000. Замечание ревьюбота про LOYALTY_REFERRAL отклонено (ответил пользователь). Ждёт ревью; Лебедевой/Харитонову (№12017081) сообщить формат и сообщить Лебедевой/Харитонову (№12017081) формат. (status: developing)
+
+- [[Saby-Calls-Hex-Integration-Research]] — 07.12, без номера: интеграция звонков Saby с Hex. Отчёт и схема готовы (`PycharmProjects/_calls-research`), рекомендовано расширение → native messaging → Hex. Ждём решения: безопасность (расширение), форк Hex или апстрим, браузер или десктоп Saby. Код не писали. (status: developing)
+
 - [[ReferralLead-CreateLead-NoSalesSources-12039290]] — №12039290, срок 06.02.2027: при создании реферальной заявки брать номер и дату сделки через Лид.Прочитать, убрать GetLeadByPartner из CreateLeadByPartner. Заведена 03.12 по ошибке [[ReferralProgram-GetLead-NotPartnerLead-05184093|№05184093]] (там же предложено ErrorMsg → предупреждение). Код не писали. (status: developing)
 
 - [[PromoCode-SaleList-Iterative-Slow-11303295]] — №11303295 реестр продаж промокодов: [MR !156172](https://git.sbis.ru/warehouse/price-formation/-/merge_requests/156172) открыт; 04.12 RecordSet.Extend и подстройка блока только по первому блоку (замечание ревьюбота) запушены amend-ом; затем бюджет времени 1 с и подстройка блока только при «Все», вынесено в `IterativeMultiBlockMixin` (подключён только к промокодам) — `67b48bdf41`; тесты ждут CI / сборки на SDK 271000.
@@ -114,7 +122,7 @@ SBIS/Saby loyalty + price formation, ветка `rc-26.3211`. Wasaby: 3-level (s
 - [[Saby-Dialog-Wiki-Ingest-Button]] — кнопка ингеста диалога SBIS в вики через opencode serve; установлен userscript, первый прогон на звонке с Матюшевым 19.11.
 - [[Loyalty-External-License-Shift-Open-07282570]] — №07282570, 27.1100: 24.11 MR !154956 возвращён на доработку («Замечания, ч1»), 7 новых открытых комментариев Матюшева. Правки подбора ТП запушены (cdf6c79cfc), online: 6657 тестов, 97 пропущено, без падений. Ильнур Шарипов подтвердил текущий формат Require. Второй раунд правок запушен (dfbaf108b7): фича в RefreshLicense убрана, все неизвестные строки пропускаются, перехват Require сужен до NetworkException. Полный online-прогон: 6658 тестов, 97 пропущено, без падений. (status: developing)
 
-- [[PromoCode-Design-Title-Logo-Missing-11122177]] — №11122177, 26.6200: у ТП 285 в источнике нет логотипа (FsLogo пуст, Landing содержит баннер); заголовок — отдельный дефект Name вместо Title (status: developing)
+- [[PromoCode-Design-Title-Logo-Missing-11122177]] — №11122177, 26.6213: фикс Title при создании шаблона промокода, MR СБИС создан (ветка 26.6213/bugfix/aatimoshenko/11122177), ждёт проверки; логотипа у ТП нет в источнике (status: developing)
 
 - [[ReferralProgram-Offer-Details-BL-Calls-10224706]] — №10224706, 27.1100: FutureInvoke в начале Read, get в конце, без helper-функций; коммит 0602ef4b68, MR СБИС [01a1ed89], GitLab !154708–!154709; 11/387 тестов OK, pylint R0915 56/50 (status: developing)
 

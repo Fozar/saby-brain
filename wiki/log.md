@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Operation Log"
-updated: 2026-12-02
+updated: 2026-12-07
 tags:
   - meta
   - log
@@ -9,6 +9,10 @@ status: evergreen
 related:
   - "[[index]]"
 ---
+
+## 2026-12-07 — Исследование: звонки Saby и Hex
+
+[[Saby-Calls-Hex-Integration-Research]]: разобраны `video/media-server`, `video/videocall`, форк Jigasi (rc-27.1100) и `anomalyco/hex`. Выводы: звонки Saby на Jitsi без P2P, звук приходит отдельно по участникам, своего события «говорит» нет, состояние в `window.store`; Hex определяет звонок по микрофону и списку сайтов (Saby нет), говорящих читает через UI Automation (Slack, Meet), плагинов нет. Рекомендовано браузерное расширение → native messaging → Hex; серверную расшифровку Saby не использовать. Отчёт и схема в `PycharmProjects/_calls-research`.
 
 ## 2026-12-02 — План декабря: планы и вопросы по 14 задачам
 

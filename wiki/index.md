@@ -26,7 +26,7 @@ related:
 - [[ReferralLead-CreateLeadByPartner-Deprecated-CRMEvent-11192441]] - №11192441, 26.6100: устаревший CRMEvent.listWithDocumentsEDO зовёт advert-service (SourcesSales.GetLeadInfoV2), не мы; передаём Сокову М.А., свои 2 избыточных вызова отложены (status: analyzing)
 - [[Workstation-Network-Outage-Diagnostic]] — 20.11.2026: диагностика периодической недоступности внешнего интернета на рабочем ПК `R54-TIMOSHENKO`; DNS и шлюз работают, `10.76.140.150` отдаёт Network Unreachable; после перезагрузки с теми же IP/шлюзом/DNS TCP к внешним адресам работает; первопричина не установлена (status: analyzing)
 - [[Loyalty-December-2026-WorkPlan]] — декабрь 2026: 14 задач Тимошенко (без выпуска версий и оргработ), группы лицензии / франшиза / реестры, связи и порядок; сводка вопросов по адресатам, ТЗ трёх проектов (status: developing)
-- [[Loyalty-License-Client-Window-Missing-Licenses-12016980]] — №12016980, 27.1100: метод недостающих лицензий лояльности для окна клиента, вход — список ТП; итог звонка 30.11 (status: analyzing)
+- [[Loyalty-License-Client-Window-Missing-Licenses-12016980]] — №12016980, 27.1100: метод `LoyaltyLicense.GetMissingLicenses` (список ТП → коды недостающих лицензий) по кешу в LoyaltyCommon; коммит b13d80064c, MR СБИС 01a24fe7 (!156399–!156400), тесты OK на SDK 271000 (status: developing)
 - [[Loyalty-License-Client-Add-To-Sale-12022738]] — №12022738, 27.1100: loyalty_integration в GetDiscountCardByClient / GetBonusInfo(ForClient) и ExternalIntegration.Find; продолжение №07282646, ТР с Ушаковым (status: analyzing)
 - [[Loyalty-License-Cache-Partial-Update-07169702]] — №07169702, 27.1100: частичное обновление кеша лицензий при сохранении настроек карт/промокодов, бонусов, рефералки, внешних систем (status: analyzing)
 - [[CumulativeGift-Franchise-Partners-Condition-10263582]] — №10263582, 27.1100: накопительные подарки с условием «Партнёры» под fch_cml_gift; запрет в _check_franchise_rules (status: analyzing)
@@ -219,6 +219,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[getting-started
 
 ## Concepts
 
+- [[Saby-Calls-Hex-Integration-Research]] — 07.12.2026, без номера задачи: звонки Saby (Jitsi, окно meet.saby.ru, поток на участника) и Hex (обнаружение по микрофону, говорящие через UI Automation, без плагинов); рекомендовано расширение → native messaging → Hex (status: developing)
 
 - [[ReferralStub-ClientAccountId-INN-KPP-11095710]] — идентификатор аккаунта клиента и реквизиты в корешке заявки (№11095710, веха 26.5134, status: testing)
 - [[ReferralStub-ContactName-Assignee-CRMPreload-11026436]] — №11026436: ФИО контактного лица не попадало в корешок из ЛК партнёра (ContactType=assignee без FullName), фикс написан
@@ -630,7 +631,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[getting-started
 - [[SabyGet-Franchisee-Bonus-Widget-Description-110512550]] — №110512550, 26.6100: доброска в online и СДК; логи 26.11: 210 Б доходят до обеих точек, но online отдаёт общий текст. SELECT на test-online подтвердил: «10%» активна и без ограничения срока, но не привязана к типу карты №2 ни у владельца, ни у партнёра. Когда изменилась настройка, не установлено; откат не вернёт связь (status: developing)
 - [[SabyGet-Franchisee-Bonus-Widget-Compatibility-1128680]] — №1128680, 26.6102: партнёр на 51XX, владелец на 61XX. Откат СДК запушен: b9c1ba6f3. Онлайн не меняли. test-core-and-service: 1234 теста, 1 пропуск, без падений. Доброска не создана, стенд не проверен. (status: developing) Соседний вызов Bonus.ReadSettings локально убран по ревью !28345; второй откат запушен отдельным коммитом 1a9b03dce. Возврат правок: GetDescription — №110512550; ReadSettings — №1128632.
 
-- [[PromoCode-Design-Title-Logo-Missing-11122177]] — №11122177, 26.6200: у ТП 285 в источнике нет логотипа (FsLogo пуст, Landing содержит баннер); заголовок — отдельный дефект Name вместо Title (status: developing)
+- [[PromoCode-Design-Title-Logo-Missing-11122177]] — №11122177, 26.6213: фикс Title при создании шаблона промокода, MR СБИС создан (ветка 26.6213/bugfix/aatimoshenko/11122177), ждёт проверки; логотипа у ТП нет в источнике (status: developing)
 - [[PromoCode-Design-Tab-Old-Design-11121561]] — №11121561, перенесена в 6211: вкладка Дизайн нового промокода рисуется брендбуком (в Create нет SiteId). 02.12 по ленте MR (Матюшев, Ютман) — вариант Б: под фичей Create не отдаёт ThemeData. Ветка 26.6211/bugfix/aatimoshenko/11121561, коммит e951f76f0f (после ревьюбота) запушен, ветка подставляется в MR 01a23152, тесты зелёные (8/8, красный без фикса, регресс OK); фронт (Config.ts createRecord) должен доработать Ютман. Ждём фронт Ютман, проверять вместе. (status: developing)
 - [[Promotion-Sale-List-Stamps-In-Common-Registry-12167452]] — №12167452, веха 27.1100: продажи только со штампиками видны в общем реестре акций и итогах; условие по Stamps в get_sale_list/get_sale_totals/fill_sale_totals не учитывает выбранную акцию. Оценка без ИИ ~1,5 дня. (status: analyzing)
 - [[Claude-Code-WSL-French-Proxy]] — Claude Code в Ubuntu WSL 2 через французский прокси 78.24.248.211:3128: установлен 2.1.333, SHA-256 сверен, клиент не запускался; изоляция проверена (status: developing)

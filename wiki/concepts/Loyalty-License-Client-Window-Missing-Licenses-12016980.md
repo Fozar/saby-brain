@@ -2,8 +2,8 @@
 type: concept
 title: "Метод недостающих лицензий лояльности для окна клиента в рознице — №12016980"
 created: 2026-12-02
-updated: 2026-12-02
-status: analyzing
+updated: 2026-12-07
+status: developing
 tags:
   - license
   - retail
@@ -39,7 +39,26 @@ related:
 
 ## Где остановились
 
-Не начинали.
+07.12: тех. решение принято, код и тесты в ветке `27.1100/feature/aatimoshenko/12016980` (основная папка, от `origin/rc-27.1100` 06ae2eab23). Коммит `b13d80064c` запушен (amend-ами от `98df11b765`: тесты на `TransactionTestCase`, `access_mode="0"`; 10/10 OK), [MR СБИС 01a24fe7](https://online.sbis.ru/opendoc.html?guid=01a24fe7-feaf-7fa4-9e5d-8c9df3d2de7f&client=3) (приложения online, presto-offline, retail-offline), GitLab !156399–!156400. Стенд пересобран на SDK 271000: новые 10 тестов OK; соседние тесты лицензий (check_license 15, get_license_info 1, refresh_license 9, check_for_sale_point_list 10, license_dispatcher 20, license_consumers_getter 7, promocode_license 3) OK. pylint 10/10. Полный online не прогонялся. По замечанию пользователя метод перебирает `LicenseType`, а не ключи кеша (`StrEnum` сравнивается со строкой), отдельный разбор ключа убран. Дальше: ревью MR; сообщить Лебедевой имя метода и формат ответа, чтобы Розница подключила окно клиента. QA проверяет вместе с доработкой Розницы.
+
+04.12 Лебедева: делаем в приоритете, внедрение в розницу в декабре. ТР родителя (ссылка на диск dev.saby.ru) прочитать не удалось.
+
+## Решения и почему
+
+- **Новый метод `LoyaltyLicense.GetMissingLicenses(SalePointList) → TEXT[]` в LoyaltyCommon, только по локальному кешу** + фоновое обновление (как `GetTypesBySalePoint`). Одна реализация для онлайна и кассы, без сетевых вызовов: окно клиента открывается часто. Заглушку `GetLicenseInfo` и `GetLicenseWarning` не трогали.
+- **Коды — как в задаче** (`LOYALTY_REFERRAL`, имя члена enum), хотя в кеше `LOYALTY_REFERAL`. С ними будет сравнивать фронт.
+- Нет ТП в кеше / кеш пуст / фича `ext_loyalty_license` выключена / пустой список → `[]`. Неизвестный ключ в кеше пропускаем. Порядок в ответе — как в enum.
+- `access_mode="0"`, как у `CheckLicense`/`GetLicenseWarning`: окно клиента открывает кассир, у которого может не быть права `PF-Discount-RO`. В `.uax` метод не добавляли — право выдано на весь объект `LoyaltyLicense`.
+- Ревью !156399 (reviewbot, Medium, 07.12): просил отдавать `LOYALTY_REFERAL`, как остальной `LoyaltyLicense`. Оставили `LOYALTY_REFERRAL`: ответ читает компонент №12017047, где код именно такой, обратно в БЛ он не передаётся. Боту ответил пользователь.
+- `_async_refresh_license` вынесен в `license/helpers/refresh.py`, чтобы не импортировать приватную функцию.
+
+**Выяснено 07.12:**
+- `RefreshLicense` пишет в кеш все 4 типа, включая `LOYALTY_INTEGRATION` (`IntegrationLicense`). При сбое биллинга по типу сохраняется прежнее значение, иначе ключа нет, а `false` из-за ошибки не появляется. Поэтому правило «false в кеше = недостающая» само выполняет «ошибка ≠ отсутствие».
+- Ключи в кеше — значения enum: `DISCOUNT_PS`, `LOYALTY_BONUS`, `LOYALTY_REFERAL` (с опечаткой), `LOYALTY_INTEGRATION`. В задаче — `LOYALTY_REFERRAL`, то есть имя члена enum.
+- Почти готовая логика уже есть: `loyaltycommon/license/helpers/warnings.py::get_license_warning_from_cache` собирает `false`-типы по ТП для `GetLicenseWarning` (online и desktop). Desktop-версия сначала ходит в облако, online вызывает `RefreshLicense` синхронно.
+- Заглушку `GetLicenseInfo` вне наших тестов никто не вызывает (saby-search по rc-27.1100).
+- Кеш на кассу приходит через `PFSync.GetSettings` (`sync_settings.py`).
+- Пример .orx-метода, который возвращает массив скаляром, — `Promotion.SetFranchise` (INT4[]).
 
 ## Что делать
 
@@ -76,6 +95,11 @@ related:
 
 ## Связь с другими задачами
 
+- **Фронт, который использует метод** (братья по родителю №12016941):
+  - [№12017081](https://online.sbis.ru/opendoc.html?guid=01a230eb-5bdc-74a8-b1f0-1be79234ee15&client=3) — Харитонов Д. (с ним Ничкова С., «Фиксация оплаты», `retail/ui`): вызвать метод до открытия окна выбора клиента, результат передать в компонент. 03.12 Ничкова спрашивает, синхронизируется ли проверка для офлайна с облака. Ответ: кеш лицензий приходит на кассу через `PFSync.GetSettings`, метод читает его локально.
+  - [№12017047](https://online.sbis.ru/opendoc.html?guid=01a230e9-aa45-796c-8b83-d8647cf7c88f&client=3) — Михель В.: компонент принимает массив кодов; `DISCOUNT_PS`/`LOYALTY_BONUS`/`LOYALTY_REFERRAL` → «Нет лицензии программы лояльности», `LOYALTY_INTEGRATION` → «Нет лицензии интеграции с системами лояльности». Коды совпадают с ответом метода.
+  - Совещание 02.12 «По проверке лицензии в окне клиента» (doc_id 642607995) — не читали.
+
 - Брат по родителю — [[Loyalty-License-Client-Add-To-Sale-12022738]] (проверка `loyalty_integration` при добавлении клиента на продажу). Хорошо делать вместе: одна логика «что используется и что куплено».
 - [[Loyalty-External-License-Customer-Selection-07282646]], [[Loyalty-External-License-PremiumBonus-Registration-07282658]] — прежний подход, часть кода (статус аккаунта, проверка при выборе клиента) может пригодиться.
 - [[Loyalty-License-Cache-Partial-Update-07169702]] — актуальность кеша.
@@ -84,9 +108,11 @@ related:
 
 | Вопрос | Кому | Блокирует? |
 |---|---|---|
-| Новый метод или доделать заглушку `LoyaltyLicense.GetLicenseInfo` (по ТЗ она как раз проверяет все параметры по ТП)? | Матюшев Д. | Да |
-| Формат ответа: массив строк-кодов (`DISCOUNTS_PS`…) или записи с текстом предупреждения? | Лебедева Н. | Да |
-| При пустом кеше отдать `[]` или отдельный признак «не удалось проверить»? | Лебедева Н., Матюшев Д. | Нет (по умолчанию `[]`) |
+| На кассе кеш свежий настолько, насколько свежа последняя синхронизация `PFSync.GetSettings`; в онлайне кеш живёт до 8 ч — устраивает ли это окно клиента? | Лебедева Н. | Нет |
+
+
+
+Закрыто 07.12 (решил пользователь): новый метод, а не заглушка `GetLicenseInfo`; ответ — массив кодов в написании задачи; при пустом кеше `[]`.
 
 ## Roadmap
 
@@ -98,3 +124,6 @@ related:
 
 - Задача: https://online.sbis.ru/opendoc.html?guid=01a230e8-463c-7d26-89ef-309862b8e1b5&client=3
 - Родитель: https://online.sbis.ru/opendoc.html?guid=01a230e6-fe98-77f0-92d8-e72c7f12cadd&client=3
+- Ветка: `27.1100/feature/aatimoshenko/12016980`, коммит `b13d80064c`
+- MR СБИС: https://online.sbis.ru/opendoc.html?guid=01a24fe7-feaf-7fa4-9e5d-8c9df3d2de7f&client=3
+- GitLab: https://git.sbis.ru/warehouse/price-formation/-/merge_requests/156399, https://git.sbis.ru/warehouse/price-formation/-/merge_requests/156400
